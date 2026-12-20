@@ -423,6 +423,12 @@
     "slideStatus": "Notizia {current} di {total}",
     "playVideo": "Riproduci il video",
     "items": {
+      "christmas": {
+        "title": "Chiudiamo l'anno festeggiando",
+        "body": "Prima di salutare l'anno, la nostra sala si è riempita di feste di Natale e bei momenti. Grazie a chi ha festeggiato con noi. Prepariamo il tuo prossimo evento?",
+        "alt": "Feste di Natale al De Diez a Dos: festa, bancone e ingresso addobbato",
+        "ctaLabel": "Prenota la tua data"
+      },
       "sonido": {
         "title": "Consolle DJ e audio professionale",
         "body": "Abbiamo aggiunto una consolle DJ con attrezzatura professionale e un impianto audio che riempie la sala con un suono nitido e avvolgente. La tua musica, i tuoi discorsi e ogni esibizione si sentiranno come meritano.",

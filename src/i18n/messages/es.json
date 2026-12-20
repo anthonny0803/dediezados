@@ -423,6 +423,12 @@
     "slideStatus": "Noticia {current} de {total}",
     "playVideo": "Reproducir el vídeo",
     "items": {
+      "christmas": {
+        "title": "Cerramos el año celebrando",
+        "body": "Antes de despedir el año, nuestra sala se ha llenado de fiestas de Navidad y buenos momentos. Gracias a quienes habéis celebrado con nosotros. ¿Preparamos tu próximo evento?",
+        "alt": "Celebraciones de Navidad en De Diez a Dos: fiesta, barra y entrada decorada",
+        "ctaLabel": "Reserva tu fecha"
+      },
       "sonido": {
         "title": "Cabina de DJ y sonido profesional",
         "body": "Hemos incorporado una cabina de DJ con equipo profesional y un sistema de sonido que llena la sala con un audio nítido y envolvente. Tu música, tus discursos y cada actuación se escucharán como merecen.",

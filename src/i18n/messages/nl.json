@@ -423,6 +423,12 @@
     "slideStatus": "Bericht {current} van {total}",
     "playVideo": "De video afspelen",
     "items": {
+      "christmas": {
+        "title": "We sluiten het jaar feestend af",
+        "body": "Voor het einde van het jaar vulde onze zaal zich met kerstfeesten en mooie momenten. Dank aan iedereen die met ons heeft gevierd. Zullen we uw volgende evenement voorbereiden?",
+        "alt": "Kerstvieringen bij De Diez a Dos: feest, bar en versierde entree",
+        "ctaLabel": "Reserveer uw datum"
+      },
       "sonido": {
         "title": "DJ-booth en professioneel geluid",
         "body": "We hebben een DJ-booth met professionele apparatuur en een geluidsinstallatie toegevoegd die de zaal vult met helder, omhullend geluid. Uw muziek, uw speeches en elk optreden klinken zoals ze verdienen.",

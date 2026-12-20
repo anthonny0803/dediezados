@@ -423,6 +423,12 @@
     "slideStatus": "Wiadomość {current} z {total}",
     "playVideo": "Odtwórz wideo",
     "items": {
+      "christmas": {
+        "title": "Kończymy rok świętując",
+        "body": "Przed pożegnaniem roku nasza sala wypełniła się świątecznymi imprezami i miłymi chwilami. Dziękujemy wszystkim, którzy świętowali z nami. Przygotujemy Twoje następne wydarzenie?",
+        "alt": "Świąteczne imprezy w De Diez a Dos: zabawa, bar i udekorowane wejście",
+        "ctaLabel": "Zarezerwuj swój termin"
+      },
       "sonido": {
         "title": "Stanowisko DJ-a i profesjonalne nagłośnienie",
         "body": "Wyposażyliśmy salę w stanowisko DJ-a z profesjonalnym sprzętem i system nagłośnienia, który wypełnia wnętrze czystym, przestrzennym dźwiękiem. Twoja muzyka, przemówienia i każdy występ zabrzmią tak, jak na to zasługują.",

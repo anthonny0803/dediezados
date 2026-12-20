@@ -423,6 +423,12 @@
     "slideStatus": "Item {current} of {total}",
     "playVideo": "Play the video",
     "items": {
+      "christmas": {
+        "title": "Closing the year in celebration",
+        "body": "As the year draws to a close, our venue has been filled with Christmas parties and good times. Thank you to everyone who celebrated with us. Shall we plan your next event?",
+        "alt": "Christmas celebrations at De Diez a Dos: party, bar and decorated entrance",
+        "ctaLabel": "Book your date"
+      },
       "sonido": {
         "title": "DJ booth and professional sound",
         "body": "We have added a DJ booth with professional equipment and a sound system that fills the hall with crisp, immersive audio. Your music, your speeches and every performance will sound just as they deserve.",
