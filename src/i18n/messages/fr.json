@@ -423,6 +423,12 @@
     "slideStatus": "Actualité {current} sur {total}",
     "playVideo": "Lire la vidéo",
     "items": {
+      "christmas": {
+        "title": "Nous terminons l'année en fête",
+        "body": "Avant de dire au revoir à l'année, notre salle s'est remplie de fêtes de Noël et de bons moments. Merci à toutes les personnes qui ont célébré avec nous. Préparons-nous votre prochain événement ?",
+        "alt": "Fêtes de Noël chez De Diez a Dos : soirée, bar et entrée décorée",
+        "ctaLabel": "Réservez votre date"
+      },
       "sonido": {
         "title": "Cabine DJ et son professionnel",
         "body": "Nous avons installé une cabine DJ dotée d'un équipement professionnel et d'un système de sonorisation qui remplit la salle d'un son net et enveloppant. Votre musique, vos discours et chaque prestation seront entendus comme ils le méritent.",

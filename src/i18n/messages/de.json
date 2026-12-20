@@ -423,6 +423,12 @@
     "slideStatus": "Neuigkeit {current} von {total}",
     "playVideo": "Video abspielen",
     "items": {
+      "christmas": {
+        "title": "Wir feiern das Jahr zu Ende",
+        "body": "Vor dem Jahreswechsel war unser Saal voller Weihnachtsfeiern und schöner Momente. Danke an alle, die mit uns gefeiert haben. Planen wir Ihre nächste Veranstaltung?",
+        "alt": "Weihnachtsfeiern bei De Diez a Dos: Party, Bar und geschmückter Eingang",
+        "ctaLabel": "Ihren Termin reservieren"
+      },
       "sonido": {
         "title": "DJ-Pult und professioneller Sound",
         "body": "Wir haben ein DJ-Pult mit professioneller Ausstattung und eine Beschallungsanlage installiert, die den Saal mit klarem, raumfüllendem Klang erfüllt. Ihre Musik, Ihre Reden und jeder Auftritt klingen so, wie sie es verdienen.",
