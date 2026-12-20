@@ -28,7 +28,7 @@ import type { NewsItemConfig } from '@/types/news';
  */
 
 /** Bump only for genuinely new content: it reopens the modal for every visitor. */
-export const NEWS_RELEASE_ID = '2026-10-sonido-antonio-tomas';
+export const NEWS_RELEASE_ID = '2026-12-christmas-events';
 
 export const NEWS_STORAGE_KEY = 'dediezados:news:release';
 
@@ -60,10 +60,29 @@ const photo = (version: string, publicId: string, size: PhotoSize): NewsItemConf
 /**
  * Copy is provisional until the client approves it.
  *
- * The sound and Antonio Tomás series open the feed, then the review and the
- * stage series. Each series shares one text: one message, several views of it.
+ * The Christmas series opens the feed, then the sound and Antonio Tomás series,
+ * the review and the stage series. Each series shares one text: one message,
+ * several views of it.
  */
 export const newsItems: NewsItemConfig[] = [
+  {
+    id: 'christmas1',
+    contentKey: 'christmas',
+    media: photo('v1797758768', 'WhatsApp_Image_2026-12-10_at_19.34.50_qykt7e', STAGE_SIZE),
+    cta: { href: '#contact' },
+  },
+  {
+    id: 'christmas2',
+    contentKey: 'christmas',
+    media: photo('v1797758768', 'WhatsApp_Image_2026-12-10_at_19.35.17_ug1cav', STAGE_SIZE),
+    cta: { href: '#contact' },
+  },
+  {
+    id: 'christmas3',
+    contentKey: 'christmas',
+    media: photo('v1797758768', 'WhatsApp_Image_2026-12-10_at_19.34.30_zyhe0u', STAGE_SIZE),
+    cta: { href: '#contact' },
+  },
   {
     id: 'sonido1',
     contentKey: 'sonido',
